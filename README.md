@@ -7,7 +7,7 @@ This repository is a supporting resource for our [Programming with Swift: Fundam
 The following guides explain how you can install Swift on each supported platform. Choose the appropriate guide for your platform:
 
 - [macOS Sequoia](platforms/macOS/README.md)
-- [Ubuntu 24.04 LTS](platforms/ubuntu/README.md)
+- [Ubuntu 26.04 LTS](platforms/ubuntu/README.md)
 - [Windows 10](platforms/windows10/README.md)
 - [Windows 11](platforms/windows11/README.md)
 

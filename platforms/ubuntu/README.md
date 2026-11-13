@@ -1,4 +1,4 @@
-# Ubuntu 24.04 LTS
+# Ubuntu 26.04 LTS
 
 [**Ubuntu**](https://ubuntu.com/desktop) was the first Linux distribution to support Swift. Together with [Visual Studio Code](https://code.visualstudio.com), it makes an excellent development platform for students using Linux.
 
@@ -15,13 +15,13 @@ sudo apt install -y curl
 Next, use **curl** to download the Swiftly installer:
 
 ```
-curl -O https://download.swift.org/swiftly/linux/swiftly-1.0.1-$(uname -m).tar.gz
+curl -O https://download.swift.org/swiftly/linux/swiftly-$(uname -m).tar.gz
 ```
 
 Now unzip the file you just downloaded:
 
 ```
-tar -zxf swiftly-1.0.1-$(uname -m).tar.gz
+tar -zxf swiftly-$(uname -m).tar.gz
 ```
 
 And run it as follows:
@@ -55,5 +55,5 @@ swift --version
 
 ---
 
-Last updated: 27 Sept. 2025 \
+Last updated: 13 Nov. 2026 \
 Author: [Steven Van Impe](https://github.com/svanimpe)
